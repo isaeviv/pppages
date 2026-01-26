@@ -1,4 +1,5 @@
 @import url("bootstrap.min.css");
+@import url("custom.css");
 
 @font-face {
   font-family: 'Arsenal';
@@ -19,15 +20,6 @@
 body {
   background-color: #FFF3E3;
   font-family: 'Arsenal', sans-serif !important;
-}
-
-.nav-link {
-  color: black !important;
-}
-
-.icon{ 
-  max-width: 40px;
-  max-height: 40px;
 }
 
 h3 {
