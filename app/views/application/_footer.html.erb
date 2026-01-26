@@ -1,0 +1,33 @@
+<footer class="my-3 fs-4 border-top border-bottom border-black border-5 px-1">
+  <div class="containet">
+    <div class="row py-5 px-3">
+      <div class="col-lg-4 col-md-12">
+        <h3>Информация</h3>
+        <div class="wrapper mb-3 mt-5 fs-6">
+          <%= link_to 'О нас', posts_path, class: 'link-dark link-underline link-underline-opacity-0' %>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-12 text-center">
+        <h3>Мы в социальных сетях</h3>
+        <div class="d-flex justify-content-center align-intems-center mt-4">
+          <%= link_to "#" do%>
+            <%= image_tag "telegram.png", class: 'icon mx-4' %>
+          <% end %>
+          <%= link_to "#" do%>
+            <%= image_tag "vk.png", class: 'icon mx-4' %>
+          <% end %>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-12 text-end">
+        <h3>Контакты</h3>
+        <div class="fs-6 mt-4">
+          <p>
+            +7 963 574 79 20
+            <br>
+            perpet@mail.com
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
