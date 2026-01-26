@@ -17,6 +17,15 @@
 }
 
 body {
-  background-color: rgba(242, 224, 204, 1);
+  background-color: #FFF3E3;
   font-family: 'Arsenal', sans-serif !important;
+}
+
+.nav-link {
+  color: black !important;
+}
+
+.icon{ 
+  max-width: 40px;
+  max-height: 40px;
 }

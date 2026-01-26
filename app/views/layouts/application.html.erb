@@ -24,13 +24,10 @@
   </head>
 
   <body>
-    <nav class="bg-primary">
-      <ul>
-        <li><%= link_to 'Home', root_path %></li>
-        <li><%= link_to 'Offers', offers_path %></li>
-        <li><%= link_to 'Posts', posts_path %></li>
-      </ul>
-    </nav>
-    <%= yield %>
+    <div class="container-fluid px-4">
+      <%= render 'nav_bar' %>
+      <%= yield %>
+      <%= render 'footer' %>
+    </div>
   </body>
 </html>
