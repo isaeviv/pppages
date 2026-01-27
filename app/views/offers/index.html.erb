@@ -1,5 +1,13 @@
-<h1>PERPET</h1>
-<div class="load_img">
-    <%= image_tag 'home/load_paws.png', alt: 'Принт' %>
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Объявления" %>
+
+<div class="text-center my-5">
+    <h1 class="fs-40">-ОБЪЯВЛЕНИЯ-</h1>
 </div>
-<p>Эта страница находится в разработке</p>
+
+<div id="offers" class="row">
+  <%= render @offers %>
+</div>
+
+<%= link_to "New post", new_offer_path %>

@@ -1,10 +1,7 @@
 Rails.application.routes.draw do
 
-  get '/offers', to: 'offers#index'
-  get '/offers/new', to: 'offers#new'
-  get '/posts', to: 'posts#index'
-
   resources :posts
+  resources :offers
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

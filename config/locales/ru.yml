@@ -1,0 +1,10 @@
+ru:
+  activerecord:
+    attributes:
+      offer:
+        animal_type: "Тип животного"
+        animal_types:
+          cat: "Кошка"
+          dog: "Собака"
+          rabbit: "Кролик"
+          snake: "Змей"
