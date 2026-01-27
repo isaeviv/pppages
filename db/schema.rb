@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2026_01_27_105729) do
+ActiveRecord::Schema[8.0].define(version: 2026_01_27_112735) do
   create_table "offers", force: :cascade do |t|
     t.string "title"
     t.text "body"
@@ -21,6 +21,7 @@ ActiveRecord::Schema[8.0].define(version: 2026_01_27_105729) do
     t.string "address", default: ""
     t.datetime "date_from"
     t.datetime "date_to"
+    t.string "animal_name"
   end
 
   create_table "posts", force: :cascade do |t|

@@ -1,16 +1,44 @@
-
-<div id="<%= dom_id offer %>" class="col-12 mb-5">
-  <div class="border border-black border-4">
-    <div class="row g-0">
-      <div class="col-lg-6 col-md-12 overflow-hidden offer-body py-4 px-5">
-        <%= offer.body %>
+<div id="<%= dom_id offer %>" class="col-lg-4 col-md-12 mb-5 d-flex">
+  
+  <div class="vertical-label">
+    <div class="vertical-label-content d-flex align-items-center justify-content-center">
+      <span class="vertical-label-text bg-black text-white w-100">
+        <%= offer.created_at&.strftime("%d.%m.%Y") || "Дата" %>
+      </span>
+    </div>
+  </div>
+  
+  <div class="card rounded-0 border-black border-4 bg-primary h-100 w-100">
+    
+    <div class="card-body overflow-hidden p-0">
+      
+      <div class="offer-image-wrapper  border-bottom border-4 border-black">
+        <%= image_tag image_for(offer), class: "card-top-image" %>
       </div>
-      <div class="col-lg-3 col-md-12 d-flex align-items-end">
-        <%= link_to offer, class: 'f-bold bg-black border-black btn btn-dark m-0 rounded-0 px-5 w-100 d-inline-flex justify-content-center align-items-center fs-3'  do %>
-          <span class="d-inline">Ознакомиться</span>
-          <%= image_tag "arrow.svg", class: "ms-5", style: "height: 1rem" %>
-        <%end%>
+      <div class="">
+        <div class="d-flex justify-content-center align-items-center mb-3 border-bottom border-black">
+          <span class="text-uppercase fs-1 text-black"><%= offer.animal_name %></span>
+          <span class="mx-2 fs-4 text-black">
+            <%= [
+              (I18n.t("activerecord.attributes.offer.animal_types.#{offer.animal_type}") +","),
+              offer.age,
+              "года"
+            ].join(" ") %>
+          </span>
+        </div>
+        <div class="w-100 d-flex flex-column justify-content-center align-items-center offer-attributes mb-3 pb-3 border-bottom border-black">
+          <div><%= offer.address %></div>
+          <div><%= offer.date_from&.to_date.strftime("%d.%m.%Y")%> - <%= offer.date_to&.to_date.strftime("%d.%m.%Y")%></div>
+        </div>
       </div>
     </div>
+    
+    <%= link_to offer, 
+        class: "card-footer bg-black border-black border-4 text-decoration-none rounded-0 p-0" do %>
+      <div class="d-flex justify-content-evenly align-items-center py-3 fs-4 fw-bold text-white hover-lift">
+        <span>ПОМОЧЬ</span>
+        <%= image_tag "arrow.svg", class: "offer-arrow" %>
+      </div>
+    <% end %>
   </div>
 </div>

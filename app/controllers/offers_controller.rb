@@ -65,6 +65,6 @@ class OffersController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def offer_params
-      params.expect(offer: [ :title, :body, :animal_type, :age, :address, :date_from, :date_to])
+      params.expect(offer: [ :title, :body, :animal_type, :age, :address, :date_from, :date_to, :animal_name])
     end
 end
