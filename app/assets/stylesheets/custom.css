@@ -1,3 +1,8 @@
+:root {
+  --connecting-height: 357px;
+}
+
+
 .my-container {
   max-width: 1400px !important;
   width: 100% !important;
@@ -11,4 +16,84 @@
 .icon{ 
   max-width: 40px;
   max-height: 40px;
+}
+
+.fs-40{
+  font-size: 40px !important;
+}
+
+.bg-primary{
+  background-color: #FFF3E3 !important;
+}
+
+.drop-cap-letter {
+  font-weight: 400;
+  font-size: 6rem;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  float: left;
+  margin-right: 0.5rem;
+}
+
+
+.connecting-block {
+  min-height: var(--connecting-height) !important;
+}
+
+.dog-block {
+  height: calc(var(--connecting-height) * 0.50) !important;
+  max-height: 178px !important;
+}
+
+.animal {
+  z-index: 10 !important;
+}
+
+
+.why-us-title {
+  font-family: 'Arsenal-Bold';
+  font-size: 14rem;
+  line-height: 14rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2; /* Поверх котика */
+}
+
+.us {
+  line-height: 20rem !important;
+}
+
+.why-us-block {
+  position: relative;
+  min-height: 400px;
+}
+
+.cat-bg {
+  z-index: 1;
+  pointer-events: none;
+  
+  --cat-top: 20%;
+  --cat-right: 60%;
+  --cat-width: 30%;
+  
+  top: var(--cat-top);
+  right: var(--cat-right);
+  width: var(--cat-width);
+}
+
+.positioned-list {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  
+  top: 40%;
+  left: 50%;
+  right: var(--list-right, auto);
+  bottom: var(--list-bottom, auto);
+  width: var(--list-width, auto);
+  max-width: 35%;
+  opacity: var(--list-opacity, 1);
 }
