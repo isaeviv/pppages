@@ -18,6 +18,11 @@
   max-height: 40px;
 }
 
+.md-icon{ 
+  max-width: 60px;
+  max-height: 60px;
+}
+
 .fs-40{
   font-size: 40px !important;
 }
@@ -88,7 +93,6 @@
   position: absolute;
   z-index: 1;
   pointer-events: none;
-  
   top: 40%;
   left: 50%;
   right: var(--list-right, auto);
@@ -96,4 +100,16 @@
   width: var(--list-width, auto);
   max-width: 35%;
   opacity: var(--list-opacity, 1);
+}
+
+.f-bold{
+  font-family: 'Arsenal-Bold';
+}
+
+.rabbit {
+  max-width: 380px;
+}
+
+.important-block {
+  min-height: 520px;
 }
