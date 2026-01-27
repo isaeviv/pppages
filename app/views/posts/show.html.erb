@@ -1,6 +1,17 @@
 <p style="color: green"><%= notice %></p>
 
-<%= render @post %>
+<div id="<%= dom_id @post %>" class="col-12 mb-5">
+  <div class="border border-black border-4">
+    <div class="row g-0">
+      <div class="col-lg-9 col-md-12 overflow-hidden post-body py-4 px-5">
+        <%= @post.body %>
+      </div>
+      <div class="col-lg-3 col-md-12 d-flex flex-row-reverse align-items-end">
+        <%= image_tag ["animals/post-cat.png", "animals/mice.png"].sample, class: "post-animal"%>
+      </div>
+    </div>
+  </div>
+</div>
 
 <div>
   <%= link_to "Edit this post", edit_post_path(@post) %> |

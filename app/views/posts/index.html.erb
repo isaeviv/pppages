@@ -2,15 +2,12 @@
 
 <% content_for :title, "Posts" %>
 
-<h1>Posts</h1>
+<div class="text-center my-5">
+    <h1 class="fs-40">-СТАТЬИ-</h1>
+</div>
 
-<div id="posts">
-  <% @posts.each do |post| %>
-    <%= render post %>
-    <p>
-      <%= link_to "Show this post", post %>
-    </p>
-  <% end %>
+<div id="posts" class="row">
+  <%= render @posts %>
 </div>
 
 <%= link_to "New post", new_post_path %>

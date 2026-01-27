@@ -2,7 +2,6 @@
   --connecting-height: 357px;
 }
 
-
 .my-container {
   max-width: 1400px !important;
   width: 100% !important;
@@ -112,4 +111,13 @@
 
 .important-block {
   min-height: 520px;
+}
+
+.post-body {
+  /* max-width: 45%; */
+}
+
+.post-animal{
+  max-height: 100%;
+  max-height: 250px;
 }
